@@ -1,0 +1,12 @@
+LIBRARY libusb0_x86
+EXPORTS
+  usb_init
+  usb_find_busses
+  usb_find_devices
+  usb_get_busses
+  usb_open
+  usb_close
+  usb_claim_interface
+  usb_bulk_write
+  usb_bulk_read
+  usb_strerror
